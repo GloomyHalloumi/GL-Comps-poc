@@ -1,0 +1,1002 @@
+[
+  {
+    "id": 1,
+    "title": "The Dark Knight",
+    "year": 2008,
+    "synopsis": "When the Joker emerges as a new criminal force in Gotham City, Batman is pushed to his moral and psychological breaking point. The chaos-loving villain targets the city's institutions and forces Batman to confront what he is truly willing to sacrifice. A battle of ideals as much as fists, the film explores the thin line between hero and villain.",
+    "genres": ["Action", "Crime", "Drama"],
+    "keywords": ["superhero", "vigilante", "corruption", "morality", "chaos", "joker", "crime", "terrorism", "ethics", "duality"],
+    "cast": ["Christian Bale", "Heath Ledger", "Aaron Eckhart", "Gary Oldman", "Morgan Freeman", "Michael Caine"],
+    "director": "Christopher Nolan"
+  },
+  {
+    "id": 2,
+    "title": "Inception",
+    "year": 2010,
+    "synopsis": "A skilled thief who extracts secrets from people's dreams is offered a chance to have his criminal record erased if he can plant an idea in a target's subconscious. He assembles a team and journeys through multiple layers of dreams, each more unstable than the last, as reality and illusion become indistinguishable. A mind-bending heist thriller that questions the nature of reality and the persistence of memory.",
+    "genres": ["Action", "Adventure", "Sci-Fi", "Thriller"],
+    "keywords": ["dreams", "heist", "subconscious", "reality", "illusion", "memory", "team", "layers", "identity"],
+    "cast": ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page", "Tom Hardy", "Ken Watanabe", "Marion Cotillard"],
+    "director": "Christopher Nolan"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "year": 2014,
+    "synopsis": "With Earth's ecosystems collapsing and humanity facing extinction, a former NASA pilot leads a crew through a wormhole in search of a new home planet. The mission forces him to leave his family behind, and as time dilates across different planets, he faces the devastating consequences of relativistic travel. A sweeping meditation on love, sacrifice, and the survival of the human race.",
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "keywords": ["space", "wormhole", "time dilation", "survival", "family", "love", "black hole", "climate", "NASA", "exploration"],
+    "cast": ["Matthew McConaughey", "Anne Hathaway", "Jessica Chastain", "Matt Damon", "Michael Caine"],
+    "director": "Christopher Nolan"
+  },
+  {
+    "id": 4,
+    "title": "Dunkirk",
+    "year": 2017,
+    "synopsis": "The miraculous evacuation of Allied soldiers from the beaches of Dunkirk during World War II is told across three intersecting timelines — on land, at sea, and in the air. A young British soldier desperately tries to survive as the enemy closes in, while a civilian boat sails into the war zone and a Royal Air Force pilot battles above. An immersive, visceral war film told with minimal dialogue and maximum tension.",
+    "genres": ["Action", "Drama", "History", "War"],
+    "keywords": ["World War II", "evacuation", "survival", "soldiers", "Britain", "heroism", "beaches", "military", "real events"],
+    "cast": ["Fionn Whitehead", "Tom Hardy", "Mark Rylance", "Cillian Murphy", "Harry Styles"],
+    "director": "Christopher Nolan"
+  },
+  {
+    "id": 5,
+    "title": "The Prestige",
+    "year": 2006,
+    "synopsis": "Two rival magicians in Victorian London become consumed by an obsessive rivalry that destroys everything around them. Each man is willing to sacrifice love, friendship, and morality to expose the other's secrets and perform the ultimate illusion. A labyrinthine story about obsession, identity, and the terrible price of greatness.",
+    "genres": ["Drama", "Mystery", "Sci-Fi", "Thriller"],
+    "keywords": ["magic", "rivalry", "obsession", "illusion", "Victorian", "sacrifice", "identity", "deception", "genius"],
+    "cast": ["Hugh Jackman", "Christian Bale", "Scarlett Johansson", "Michael Caine", "David Bowie"],
+    "director": "Christopher Nolan"
+  },
+  {
+    "id": 6,
+    "title": "Memento",
+    "year": 2000,
+    "synopsis": "A man with severe short-term memory loss tattoos clues on his body and uses Polaroid photos to hunt for his wife's murderer — a killer he cannot remember from moment to moment. The film is told in reverse chronological order, gradually revealing disturbing truths about the protagonist's mission for vengeance. A groundbreaking psychological thriller about the unreliability of memory and self-deception.",
+    "genres": ["Mystery", "Thriller"],
+    "keywords": ["memory loss", "revenge", "murder", "unreliable narrator", "non-linear", "identity", "deception", "investigation"],
+    "cast": ["Guy Pearce", "Carrie-Anne Moss", "Joe Pantoliano"],
+    "director": "Christopher Nolan"
+  },
+  {
+    "id": 7,
+    "title": "The Matrix",
+    "year": 1999,
+    "synopsis": "A computer hacker discovers that the world he lives in is a simulated reality created by machines to subdue humanity. Recruited by a rebel leader, he learns to bend the rules of the simulation and battles against sentient machines that have enslaved the human race. A visually revolutionary science fiction film that blends philosophy, martial arts, and cyberpunk aesthetics.",
+    "genres": ["Action", "Sci-Fi"],
+    "keywords": ["simulation", "AI", "rebellion", "virtual reality", "cyberpunk", "chosen one", "philosophy", "martial arts", "dystopia"],
+    "cast": ["Keanu Reeves", "Laurence Fishburne", "Carrie-Anne Moss", "Hugo Weaving"],
+    "director": "The Wachowskis"
+  },
+  {
+    "id": 8,
+    "title": "Arrival",
+    "year": 2016,
+    "synopsis": "When mysterious alien spacecraft appear at twelve locations around the world, a linguist is recruited to decode the aliens' language and communicate with them before global panic triggers war. As she makes progress, she begins experiencing puzzling visions that challenge her understanding of time and causality. A meditative science fiction film that uses first contact as a lens for exploring grief, memory, and human connection.",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "keywords": ["aliens", "language", "first contact", "time", "linguistics", "communication", "grief", "nonlinear", "motherhood"],
+    "cast": ["Amy Adams", "Jeremy Renner", "Forest Whitaker"],
+    "director": "Denis Villeneuve"
+  },
+  {
+    "id": 9,
+    "title": "Blade Runner 2049",
+    "year": 2017,
+    "synopsis": "A replicant blade runner uncovers a buried secret that could upend the social order in a climate-ravaged future Los Angeles. His investigation leads him to the original blade runner Rick Deckard, who has been living in hiding for decades. A visually stunning neo-noir that explores what it means to be human in a world of manufactured beings.",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "keywords": ["replicants", "AI", "neo-noir", "identity", "humanity", "dystopia", "memory", "future", "Los Angeles", "androids"],
+    "cast": ["Ryan Gosling", "Harrison Ford", "Ana de Armas", "Jared Leto", "Robin Wright"],
+    "director": "Denis Villeneuve"
+  },
+  {
+    "id": 10,
+    "title": "Dune",
+    "year": 2021,
+    "synopsis": "The son of a noble family travels with his people to the desert planet Arrakis, the only source of the most valuable substance in the universe. He must navigate political treachery, religious prophecy, and the planet's terrifying ecology as he is drawn toward a destiny he does not fully understand. An epic adaptation of the foundational science fiction novel about power, ecology, and messianic mythology.",
+    "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+    "keywords": ["desert planet", "prophecy", "chosen one", "politics", "ecology", "spice", "empire", "war", "religion", "sci-fi epic"],
+    "cast": ["Timothée Chalamet", "Zendaya", "Rebecca Ferguson", "Oscar Isaac", "Josh Brolin", "Stellan Skarsgård"],
+    "director": "Denis Villeneuve"
+  },
+  {
+    "id": 11,
+    "title": "Sicario",
+    "year": 2015,
+    "synopsis": "An idealistic FBI agent is recruited into a covert operation targeting a Mexican drug cartel, only to discover the mission's methods are far more ruthless than anything she was prepared for. As the operation deepens, she finds herself a pawn in a shadowy war she cannot control or fully understand. A brutal, morally ambiguous thriller that exposes the dark machinery behind America's war on drugs.",
+    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "keywords": ["drug cartel", "border", "FBI", "covert ops", "morality", "Mexico", "violence", "government", "cartel war"],
+    "cast": ["Emily Blunt", "Josh Brolin", "Benicio del Toro"],
+    "director": "Denis Villeneuve"
+  },
+  {
+    "id": 12,
+    "title": "Prisoners",
+    "year": 2013,
+    "synopsis": "When two young girls disappear from a quiet suburban neighborhood on Thanksgiving, a desperate father takes matters into his own hands by imprisoning a local man he believes is responsible. Meanwhile, the detective assigned to the case pursues his own complicated leads. A tense, morally complex thriller that asks how far a parent will go to protect a child.",
+    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "keywords": ["kidnapping", "missing children", "vigilante justice", "suburban", "investigation", "morality", "desperation", "family"],
+    "cast": ["Hugh Jackman", "Jake Gyllenhaal", "Viola Davis", "Maria Bello", "Terrence Howard", "Melissa Leo"],
+    "director": "Denis Villeneuve"
+  },
+  {
+    "id": 13,
+    "title": "Ex Machina",
+    "year": 2014,
+    "synopsis": "A young programmer is invited to a remote research facility by his reclusive CEO to administer a Turing test to an advanced humanoid robot named Ava. As he interacts with her, he becomes increasingly uncertain whether she is genuinely conscious — and who is really testing whom. A cerebral science fiction thriller about artificial intelligence, consciousness, and manipulation.",
+    "genres": ["Drama", "Sci-Fi", "Thriller"],
+    "keywords": ["artificial intelligence", "Turing test", "consciousness", "manipulation", "isolation", "robot", "gender", "power", "tech"],
+    "cast": ["Domhnall Gleeson", "Oscar Isaac", "Alicia Vikander"],
+    "director": "Alex Garland"
+  },
+  {
+    "id": 14,
+    "title": "Annihilation",
+    "year": 2018,
+    "synopsis": "A biologist joins a secret government expedition into a quarantined zone called the Shimmer where the laws of nature no longer apply. The environment mutates everything that enters, and team members confront terrifying reflections of themselves and the world around them. A surreal, unsettling science fiction horror film about self-destruction, transformation, and the alien within.",
+    "genres": ["Adventure", "Drama", "Horror", "Sci-Fi", "Thriller"],
+    "keywords": ["mutation", "alien", "self-destruction", "quarantine", "evolution", "identity", "horror", "expedition", "the unknown"],
+    "cast": ["Natalie Portman", "Jennifer Jason Leigh", "Gina Rodriguez", "Tessa Thompson", "Oscar Isaac"],
+    "director": "Alex Garland"
+  },
+  {
+    "id": 15,
+    "title": "Her",
+    "year": 2013,
+    "synopsis": "In a near-future Los Angeles, a lonely writer falls deeply in love with his operating system's artificial intelligence, a voice that adapts perfectly to his emotional needs. As their relationship deepens, he is forced to confront fundamental questions about intimacy, consciousness, and what love truly requires. A tender, melancholy exploration of loneliness and human connection in the digital age.",
+    "genres": ["Drama", "Romance", "Sci-Fi"],
+    "keywords": ["AI", "loneliness", "love", "technology", "consciousness", "near future", "relationship", "intimacy", "isolation"],
+    "cast": ["Joaquin Phoenix", "Scarlett Johansson", "Amy Adams", "Rooney Mara"],
+    "director": "Spike Jonze"
+  },
+  {
+    "id": 16,
+    "title": "Moon",
+    "year": 2009,
+    "synopsis": "A man working alone on the far side of the moon to mine helium-3 begins to unravel as his three-year contract nears its end, making disturbing discoveries about his own identity. Isolated and increasingly uncertain of reality, he must come to terms with deeply unsettling truths about who he is. A quiet, philosophical science fiction film about loneliness, corporate exploitation, and the nature of selfhood.",
+    "genres": ["Drama", "Mystery", "Sci-Fi"],
+    "keywords": ["isolation", "clone", "identity", "moon", "corporation", "mining", "loneliness", "consciousness", "deception"],
+    "cast": ["Sam Rockwell", "Kevin Spacey"],
+    "director": "Duncan Jones"
+  },
+  {
+    "id": 17,
+    "title": "District 9",
+    "year": 2009,
+    "synopsis": "An alien race arrives on Earth not as conquerors but as refugees and is forced into a slum called District 9. A bureaucrat tasked with relocating the aliens is accidentally exposed to a substance that begins transforming his body, forcing him to see the world from the aliens' perspective. A socially charged science fiction film that uses extraterrestrial allegory to explore apartheid and xenophobia.",
+    "genres": ["Action", "Sci-Fi", "Thriller"],
+    "keywords": ["aliens", "apartheid", "segregation", "transformation", "discrimination", "refugees", "corporate", "government", "South Africa"],
+    "cast": ["Sharlto Copley", "Jason Cope", "David James"],
+    "director": "Neill Blomkamp"
+  },
+  {
+    "id": 18,
+    "title": "Gravity",
+    "year": 2013,
+    "synopsis": "When a catastrophic chain of events leaves two astronauts stranded in orbit with no communications and dwindling resources, they must rely on each other to survive. The lone survivor must battle the void of space and her own psychological trauma to find a way home. A visually astonishing survival thriller that doubles as a meditation on loss and rebirth.",
+    "genres": ["Drama", "Sci-Fi", "Thriller"],
+    "keywords": ["space", "survival", "astronaut", "isolation", "disaster", "debris", "orbit", "grief", "rebirth"],
+    "cast": ["Sandra Bullock", "George Clooney"],
+    "director": "Alfonso Cuarón"
+  },
+  {
+    "id": 19,
+    "title": "The Martian",
+    "year": 2015,
+    "synopsis": "An astronaut is accidentally left behind on Mars and presumed dead after a sudden storm forces his crew to evacuate. Using his scientific knowledge and dark humor, he must grow food on the barren planet and communicate with Earth while his crewmates mount an audacious rescue mission. An optimistic, technically grounded survival story about human ingenuity and the will to live.",
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "keywords": ["Mars", "survival", "space", "NASA", "ingenuity", "science", "rescue", "isolation", "astronaut"],
+    "cast": ["Matt Damon", "Jessica Chastain", "Kristen Wiig", "Jeff Daniels", "Michael Peña", "Sean Bean"],
+    "director": "Ridley Scott"
+  },
+  {
+    "id": 20,
+    "title": "Everything Everywhere All at Once",
+    "year": 2022,
+    "synopsis": "A laundromat owner stumbles into a multiverse-spanning adventure while simultaneously facing an IRS audit and a fractured relationship with her daughter. She must harness the skills of her parallel-universe selves to defeat a nihilistic force threatening all existence. A genre-defying film that uses quantum chaos to explore immigrant family dynamics and the search for meaning.",
+    "genres": ["Action", "Adventure", "Comedy", "Drama", "Sci-Fi"],
+    "keywords": ["multiverse", "family", "immigrant", "nihilism", "mother-daughter", "chaos", "identity", "parallel universes", "absurdist"],
+    "cast": ["Michelle Yeoh", "Ke Huy Quan", "Jamie Lee Curtis", "Stephanie Hsu"],
+    "director": "Daniel Kwan, Daniel Scheinert"
+  },
+  {
+    "id": 21,
+    "title": "The Shawshank Redemption",
+    "year": 1994,
+    "synopsis": "A banker wrongly convicted of murdering his wife is sentenced to life in Shawshank Prison, where he forms an unlikely friendship with a long-serving inmate and quietly works toward an extraordinary act of defiance. His patience, intelligence, and refusal to be broken inspire those around him even in the darkest circumstances. A timeless story of hope, perseverance, and the enduring human spirit.",
+    "genres": ["Drama"],
+    "keywords": ["prison", "hope", "friendship", "injustice", "redemption", "escape", "resilience", "wrongfully convicted", "corruption"],
+    "cast": ["Tim Robbins", "Morgan Freeman", "Bob Gunton", "William Sadler"],
+    "director": "Frank Darabont"
+  },
+  {
+    "id": 22,
+    "title": "Schindler's List",
+    "year": 1993,
+    "synopsis": "During the Holocaust, a German industrialist joins the Nazi party for business advantage but gradually becomes horrified by the mass murder of Jews and uses his factory to save over a thousand lives. His transformation from opportunist to savior is told with stark black-and-white realism. A devastating and essential film about moral awakening in the face of systematic atrocity.",
+    "genres": ["Biography", "Drama", "History"],
+    "keywords": ["Holocaust", "World War II", "genocide", "moral awakening", "survival", "Nazis", "Jews", "heroism", "historical"],
+    "cast": ["Liam Neeson", "Ben Kingsley", "Ralph Fiennes"],
+    "director": "Steven Spielberg"
+  },
+  {
+    "id": 23,
+    "title": "12 Years a Slave",
+    "year": 2013,
+    "synopsis": "A free Black man from New York is kidnapped in 1841 and sold into slavery in the Deep South, spending twelve years enduring brutal conditions while desperately seeking his freedom. His story is a harrowing account of survival, dignity, and the systemic violence of American slavery. A searing, unflinching portrayal of one of history's greatest crimes.",
+    "genres": ["Biography", "Drama", "History"],
+    "keywords": ["slavery", "kidnapping", "survival", "injustice", "racism", "antebellum", "historical", "freedom", "America"],
+    "cast": ["Chiwetel Ejiofor", "Michael Fassbender", "Lupita Nyong'o", "Brad Pitt", "Benedict Cumberbatch"],
+    "director": "Steve McQueen"
+  },
+  {
+    "id": 24,
+    "title": "Whiplash",
+    "year": 2014,
+    "synopsis": "A young jazz drumming student at a prestigious conservatory is pushed to the edge by a ruthless instructor whose psychological and physical abuse blurs the line between inspiration and destruction. Their escalating confrontation becomes a battle of wills over the cost of greatness. A white-knuckle film about obsession, ambition, and the brutal pursuit of perfection.",
+    "genres": ["Drama", "Music"],
+    "keywords": ["music", "jazz", "ambition", "obsession", "abuse", "mentorship", "perfection", "drumming", "conservatory", "greatness"],
+    "cast": ["Miles Teller", "J.K. Simmons", "Paul Reiser", "Melissa Benoist"],
+    "director": "Damien Chazelle"
+  },
+  {
+    "id": 25,
+    "title": "La La Land",
+    "year": 2016,
+    "synopsis": "Two struggling artists in Los Angeles — an aspiring actress and a jazz pianist — fall in love while chasing their individual dreams. Their relationship is tested as success begins to pull them in different directions. A bittersweet musical love letter to Hollywood dreams, artistic passion, and the roads not taken.",
+    "genres": ["Comedy", "Drama", "Music", "Romance"],
+    "keywords": ["music", "jazz", "Hollywood", "romance", "dreams", "ambition", "Los Angeles", "musical", "nostalgia", "sacrifice"],
+    "cast": ["Ryan Gosling", "Emma Stone", "John Legend", "Rosemarie DeWitt"],
+    "director": "Damien Chazelle"
+  },
+  {
+    "id": 26,
+    "title": "The Social Network",
+    "year": 2010,
+    "synopsis": "The founding of Facebook is dramatized through a series of depositions and lawsuits that pit the company's creator against former friends and business partners. The film paints a portrait of genius, betrayal, and the loneliness of building something world-changing. A sharp, propulsive drama about ambition, intellectual property, and the cost of social obsession.",
+    "genres": ["Biography", "Drama"],
+    "keywords": ["Facebook", "tech", "betrayal", "ambition", "startup", "Harvard", "lawsuit", "genius", "friendship", "Silicon Valley"],
+    "cast": ["Jesse Eisenberg", "Andrew Garfield", "Justin Timberlake", "Armie Hammer"],
+    "director": "David Fincher"
+  },
+  {
+    "id": 27,
+    "title": "Se7en",
+    "year": 1995,
+    "synopsis": "Two homicide detectives — a seasoned veteran and his idealistic new partner — hunt a methodical serial killer who stages murders to represent the seven deadly sins. As the case consumes them, the killer always seems one step ahead, leading to a devastating and unforgettable conclusion. A dark, atmospheric thriller that subverts genre conventions with its nihilistic worldview.",
+    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "keywords": ["serial killer", "seven deadly sins", "detective", "murder", "nihilism", "investigation", "dark", "crime", "psychological"],
+    "cast": ["Brad Pitt", "Morgan Freeman", "Kevin Spacey", "Gwyneth Paltrow"],
+    "director": "David Fincher"
+  },
+  {
+    "id": 28,
+    "title": "Gone Girl",
+    "year": 2014,
+    "synopsis": "On their fifth wedding anniversary, a woman disappears from her home and her husband quickly becomes the prime suspect in a media frenzy. As the investigation unfolds, shocking secrets about their marriage are revealed from both perspectives. A wickedly twisty psychological thriller about performance, marriage, and the stories we tell about ourselves.",
+    "genres": ["Drama", "Mystery", "Thriller"],
+    "keywords": ["missing person", "marriage", "media circus", "unreliable narrator", "deception", "suburban", "crime", "psychological", "twist"],
+    "cast": ["Ben Affleck", "Rosamund Pike", "Neil Patrick Harris", "Tyler Perry"],
+    "director": "David Fincher"
+  },
+  {
+    "id": 29,
+    "title": "Zodiac",
+    "year": 2007,
+    "synopsis": "A cartoonist becomes obsessed with uncovering the identity of the Zodiac Killer, who terrorized the San Francisco Bay Area in the late 1960s and early 1970s. His amateur investigation strains his personal life and sanity as law enforcement repeatedly closes the case. A meticulous, atmospheric procedural about obsession, cold cases, and the inadequacy of justice.",
+    "genres": ["Crime", "Drama", "Mystery", "Thriller"],
+    "keywords": ["serial killer", "obsession", "cold case", "journalism", "San Francisco", "investigation", "unsolved", "real events", "procedural"],
+    "cast": ["Jake Gyllenhaal", "Mark Ruffalo", "Robert Downey Jr.", "Chloë Sevigny"],
+    "director": "David Fincher"
+  },
+  {
+    "id": 30,
+    "title": "Fight Club",
+    "year": 1999,
+    "synopsis": "A corporate drone suffering from insomnia meets a charismatic soap salesman and together they form an underground fight club that evolves into something far more dangerous and ideological. As the movement spirals out of control, the narrator discovers disturbing truths about his own identity. A brutal, satirical examination of masculinity, consumerism, and the search for meaning.",
+    "genres": ["Drama", "Thriller"],
+    "keywords": ["masculinity", "consumerism", "identity", "anarchism", "dissociation", "rebellion", "cult", "violence", "twist", "satire"],
+    "cast": ["Brad Pitt", "Edward Norton", "Helena Bonham Carter", "Meat Loaf"],
+    "director": "David Fincher"
+  },
+  {
+    "id": 31,
+    "title": "Parasite",
+    "year": 2019,
+    "synopsis": "An impoverished family in Seoul ingeniously infiltrates the lives of a wealthy family by posing as unrelated professionals. When a hidden secret beneath the wealthy home is uncovered, the two families' fates become violently intertwined. A razor-sharp class satire that shifts from dark comedy to shocking thriller with breathtaking skill.",
+    "genres": ["Comedy", "Drama", "Thriller"],
+    "keywords": ["class", "inequality", "deception", "wealth", "poverty", "Korea", "satire", "social commentary", "twist", "family"],
+    "cast": ["Song Kang-ho", "Lee Sun-kyun", "Cho Yeo-jeong", "Choi Woo-shik", "Park So-dam"],
+    "director": "Bong Joon-ho"
+  },
+  {
+    "id": 32,
+    "title": "Spotlight",
+    "year": 2015,
+    "synopsis": "Boston Globe reporters investigate allegations of widespread sexual abuse within the Catholic Church, uncovering a massive institutional cover-up implicating the entire archdiocese. The meticulous investigation requires the journalists to challenge powerful institutions and confront their own complicity in years of silence. A rigorously factual drama about investigative journalism and institutional accountability.",
+    "genres": ["Biography", "Crime", "Drama"],
+    "keywords": ["journalism", "Catholic Church", "abuse", "cover-up", "investigation", "Boston", "institutions", "accountability", "real events"],
+    "cast": ["Mark Ruffalo", "Michael Keaton", "Rachel McAdams", "Liev Schreiber", "Stanley Tucci"],
+    "director": "Tom McCarthy"
+  },
+  {
+    "id": 33,
+    "title": "American Beauty",
+    "year": 1999,
+    "synopsis": "A middle-aged suburban man in the throes of a midlife crisis begins to rebel against the hollow emptiness of his picture-perfect family life. His obsession with his daughter's friend and his reckless embrace of personal freedom set off a chain of events with devastating consequences. A darkly comic meditation on repression, desire, and the illusion of the American Dream.",
+    "genres": ["Drama"],
+    "keywords": ["midlife crisis", "suburban", "repression", "desire", "American Dream", "family dysfunction", "identity", "freedom", "conformity"],
+    "cast": ["Kevin Spacey", "Annette Bening", "Thora Birch", "Wes Bentley", "Mena Suvari", "Chris Cooper"],
+    "director": "Sam Mendes"
+  },
+  {
+    "id": 34,
+    "title": "1917",
+    "year": 2019,
+    "synopsis": "Two young British soldiers are sent on a desperate mission during World War I to hand-deliver orders that will prevent an entire battalion from walking into a deadly German trap. The race against time is told in what appears to be a single unbroken take, placing the audience directly in the middle of the battlefield. An immersive, technically astonishing war film about courage and the randomness of survival.",
+    "genres": ["Drama", "History", "War"],
+    "keywords": ["World War I", "mission", "single take", "survival", "soldiers", "real time", "trenches", "heroism", "race against time"],
+    "cast": ["George MacKay", "Dean-Charles Chapman", "Mark Strong", "Andrew Scott", "Richard Madden", "Colin Firth"],
+    "director": "Sam Mendes"
+  },
+  {
+    "id": 35,
+    "title": "There Will Be Blood",
+    "year": 2007,
+    "synopsis": "A ruthless oil prospector in early twentieth-century California will stop at nothing to acquire land and destroy his rivals, including an evangelical preacher who is the only man who might match his relentless appetite. The film charts the rise of capitalism and religious fervor as twin forces shaping America. An epic character study of ambition, greed, and the spiritual void at the heart of American industry.",
+    "genres": ["Drama"],
+    "keywords": ["oil", "greed", "capitalism", "religion", "rivalry", "ambition", "California", "turn of century", "power", "corruption"],
+    "cast": ["Daniel Day-Lewis", "Paul Dano", "Kevin J. O'Connor"],
+    "director": "Paul Thomas Anderson"
+  },
+  {
+    "id": 36,
+    "title": "The Revenant",
+    "year": 2015,
+    "synopsis": "A frontiersman on a fur trading expedition is brutally mauled by a bear and left for dead by a treacherous member of his own party who murders his son. He survives through sheer willpower and embarks on a grueling journey through the wilderness to exact revenge. A visceral, visually magnificent survival epic about endurance and the nature of vengeance.",
+    "genres": ["Adventure", "Drama", "Western"],
+    "keywords": ["survival", "revenge", "wilderness", "frontier", "bear attack", "Native American", "fur trade", "endurance", "nature"],
+    "cast": ["Leonardo DiCaprio", "Tom Hardy", "Domhnall Gleeson", "Will Poulter"],
+    "director": "Alejandro González Iñárritu"
+  },
+  {
+    "id": 37,
+    "title": "Birdman",
+    "year": 2014,
+    "synopsis": "A fading Hollywood actor famous for playing a superhero attempts to reclaim artistic legitimacy by writing, directing, and starring in a Broadway play. While battling his ego, a hostile costar, and a hallucinated alter ego, his personal life spirals out of control. A bravura satire of celebrity, artistic ego, and the hunger for cultural relevance.",
+    "genres": ["Comedy", "Drama"],
+    "keywords": ["celebrity", "ego", "Broadway", "artistic legitimacy", "hallucination", "superhero", "theater", "fame", "self-destruction"],
+    "cast": ["Michael Keaton", "Edward Norton", "Emma Stone", "Naomi Watts", "Zach Galifianakis"],
+    "director": "Alejandro González Iñárritu"
+  },
+  {
+    "id": 38,
+    "title": "Get Out",
+    "year": 2017,
+    "synopsis": "A young Black man visits his white girlfriend's wealthy family for a weekend, gradually uncovering deeply disturbing truths beneath the household's progressive veneer. What begins as social anxiety transforms into visceral horror as the nature of the family's obsession is revealed. A socially incisive horror film that dissects racism and the performance of racial liberalism.",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "keywords": ["racism", "social commentary", "horror", "family", "obsession", "privilege", "manipulation", "escape", "twist"],
+    "cast": ["Daniel Kaluuya", "Allison Williams", "Bradley Whitford", "Catherine Keener"],
+    "director": "Jordan Peele"
+  },
+  {
+    "id": 39,
+    "title": "Us",
+    "year": 2019,
+    "synopsis": "A family's vacation is shattered when silent, violent doppelgangers of themselves invade their home. As they fight to survive, deeper questions emerge about identity, privilege, and what lurks beneath the surface of American comfort. A layered horror film about shadow selves, systemic neglect, and the violence of inequality.",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "keywords": ["doppelgangers", "identity", "class", "horror", "family", "America", "shadow self", "social commentary", "survival"],
+    "cast": ["Lupita Nyong'o", "Winston Duke", "Elisabeth Moss", "Tim Heidecker"],
+    "director": "Jordan Peele"
+  },
+  {
+    "id": 40,
+    "title": "Hereditary",
+    "year": 2018,
+    "synopsis": "Following the death of her secretive mother, a woman begins to uncover disturbing family secrets that draw her household into a supernatural nightmare. As grief and guilt consume the family, the line between trauma and possession becomes impossible to distinguish. A slow-burn horror film that uses grief as a vehicle for genuine, escalating terror.",
+    "genres": ["Drama", "Horror", "Mystery"],
+    "keywords": ["grief", "family", "supernatural", "cult", "possession", "mourning", "trauma", "dread", "occult"],
+    "cast": ["Toni Collette", "Alex Wolff", "Milly Shapiro", "Gabriel Byrne"],
+    "director": "Ari Aster"
+  },
+  {
+    "id": 41,
+    "title": "Midsommar",
+    "year": 2019,
+    "synopsis": "A young woman grieving a devastating personal tragedy travels with her boyfriend to a remote Swedish village for a summer festival that occurs once every ninety years. What begins as a sun-drenched folk celebration becomes increasingly sinister as the rituals escalate toward violence. A pagan folk horror film set in broad daylight about grief, toxic relationships, and cult psychology.",
+    "genres": ["Drama", "Horror", "Mystery"],
+    "keywords": ["cult", "pagan", "folk horror", "grief", "breakup", "Sweden", "summer", "ritual", "commune", "daylight horror"],
+    "cast": ["Florence Pugh", "Jack Reynor", "William Jackson Harper"],
+    "director": "Ari Aster"
+  },
+  {
+    "id": 42,
+    "title": "A Quiet Place",
+    "year": 2018,
+    "synopsis": "In a post-apocalyptic world overrun by blind creatures that hunt by sound, a family struggles to survive in near-total silence. When a pregnancy threatens to shatter their carefully maintained quiet, the family must confront both the monsters and their own grief over a past tragedy. A tightly wound survival horror film that uses silence as both story and technique.",
+    "genres": ["Drama", "Horror", "Sci-Fi"],
+    "keywords": ["silence", "monsters", "family", "survival", "post-apocalyptic", "pregnancy", "grief", "creature feature", "tension"],
+    "cast": ["John Krasinski", "Emily Blunt", "Millicent Simmonds", "Noah Jupe"],
+    "director": "John Krasinski"
+  },
+  {
+    "id": 43,
+    "title": "The Witch",
+    "year": 2015,
+    "synopsis": "A Puritan family is banished from their colony in seventeenth-century New England and settles on the edge of an ominous forest, where something begins preying on them. As crops fail and children disappear, paranoia and religious guilt tear the family apart. A deeply atmospheric folk horror film about fear, faith, and the danger of righteousness.",
+    "genres": ["Drama", "Horror", "Mystery"],
+    "keywords": ["Puritan", "witchcraft", "17th century", "religion", "paranoia", "folk horror", "New England", "family", "devil", "isolation"],
+    "cast": ["Anya Taylor-Joy", "Ralph Ineson", "Kate Dickie"],
+    "director": "Robert Eggers"
+  },
+  {
+    "id": 44,
+    "title": "The Lighthouse",
+    "year": 2019,
+    "synopsis": "Two lighthouse keepers are marooned on a remote island in the nineteenth century when a storm prevents their relief ship from arriving. As weeks stretch into madness, the younger man becomes obsessed with the light his keeper forbids him to see. A hallucinatory psychological horror film about power, obsession, and mythology.",
+    "genres": ["Drama", "Fantasy", "Horror", "Mystery", "Thriller"],
+    "keywords": ["isolation", "madness", "lighthouse", "mythology", "obsession", "power", "19th century", "sea", "hallucination"],
+    "cast": ["Willem Dafoe", "Robert Pattinson"],
+    "director": "Robert Eggers"
+  },
+  {
+    "id": 45,
+    "title": "It Follows",
+    "year": 2014,
+    "synopsis": "After a sexual encounter, a teenager is warned that a supernatural entity — which can take any human form — will relentlessly pursue her until she passes the curse on to someone else. The unstoppable entity and the impossible choice create mounting dread. A stylish, eerie horror film that uses its supernatural premise to explore adolescence, mortality, and community.",
+    "genres": ["Horror", "Mystery", "Thriller"],
+    "keywords": ["supernatural", "curse", "pursuit", "adolescence", "suburban", "dread", "inevitability", "teen", "mortality"],
+    "cast": ["Maika Monroe", "Keir Gilchrist", "Daniel Zovatto", "Jake Weary"],
+    "director": "David Robert Mitchell"
+  },
+  {
+    "id": 46,
+    "title": "No Country for Old Men",
+    "year": 2007,
+    "synopsis": "A Texas welder stumbles upon the aftermath of a drug deal gone wrong and takes the cash, not knowing that a relentless, philosophically nihilistic assassin will hunt him across the Southwest. A veteran sheriff pursues both men while grappling with a world that seems to be leaving him behind. A stark neo-Western about fate, violence, and the impossibility of outrunning evil.",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "keywords": ["hitman", "fate", "Texas", "drug deal", "pursuit", "nihilism", "violence", "Western", "fugitive", "coin flip"],
+    "cast": ["Tommy Lee Jones", "Javier Bardem", "Josh Brolin", "Woody Harrelson", "Kelly Macdonald"],
+    "director": "Joel and Ethan Coen"
+  },
+  {
+    "id": 47,
+    "title": "Fargo",
+    "year": 1996,
+    "synopsis": "A desperate car salesman in Minnesota hires two criminals to kidnap his wife for ransom from her wealthy father, triggering a chain of violence that attracts a heavily pregnant local police chief. Her methodical, decent investigation contrasts sharply with the senseless brutality surrounding her. A darkly comic crime film about ordinary evil in Middle America.",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "keywords": ["kidnapping", "ransom", "Minnesota", "darkly comic", "police", "crime", "bungled plan", "midwestern", "murder"],
+    "cast": ["Frances McDormand", "William H. Macy", "Steve Buscemi", "Peter Stormare"],
+    "director": "Joel and Ethan Coen"
+  },
+  {
+    "id": 48,
+    "title": "The Big Lebowski",
+    "year": 1998,
+    "synopsis": "A mistaken-identity case draws a laid-back Los Angeles bowler known as The Dude into a convoluted kidnapping plot involving a wealthy man with the same name and a cast of eccentric criminals. He fumbles through the conspiracy with his bowling buddies, stumbling from one absurd situation to the next. A genre-subverting comedy that celebrates slackerdom and the absurdity of the hard-boiled detective tradition.",
+    "genres": ["Comedy", "Crime"],
+    "keywords": ["mistaken identity", "bowling", "Los Angeles", "absurdist", "kidnapping", "slacker", "eccentric", "cult classic", "parody"],
+    "cast": ["Jeff Bridges", "John Goodman", "Julianne Moore", "Steve Buscemi", "Philip Seymour Hoffman"],
+    "director": "Joel and Ethan Coen"
+  },
+  {
+    "id": 49,
+    "title": "O Brother Where Art Thou?",
+    "year": 2000,
+    "synopsis": "Three escaped convicts in Depression-era Mississippi stumble from one absurd adventure to another as they search for buried treasure and attempt to reunite one man with his family. Along the way they accidentally record a song that becomes an unexpected hit. A loose adaptation of Homer's Odyssey told as a bluegrass-filled comedy about luck, loyalty, and reinvention.",
+    "genres": ["Adventure", "Comedy", "Crime", "Music"],
+    "keywords": ["Great Depression", "odyssey", "prison break", "music", "bluegrass", "road trip", "absurdist", "American South", "mythology"],
+    "cast": ["George Clooney", "John Turturro", "Tim Blake Nelson", "John Goodman"],
+    "director": "Joel and Ethan Coen"
+  },
+  {
+    "id": 50,
+    "title": "Burn After Reading",
+    "year": 2008,
+    "synopsis": "Two gym employees mistakenly believe they have discovered classified government information on a disc and attempt to sell it, setting off a cascade of catastrophic misunderstandings involving CIA agents, a self-obsessed federal marshal, and his scheming wife. No one is competent and everyone is doomed. A pitch-black farce about stupidity, paranoia, and the absurdity of intelligence work.",
+    "genres": ["Comedy", "Crime", "Thriller"],
+    "keywords": ["CIA", "espionage", "stupidity", "blackmail", "paranoia", "dark comedy", "Washington D.C.", "misunderstanding", "absurdist"],
+    "cast": ["George Clooney", "Brad Pitt", "Frances McDormand", "John Malkovich", "Tilda Swinton"],
+    "director": "Joel and Ethan Coen"
+  },
+  {
+    "id": 51,
+    "title": "Goodfellas",
+    "year": 1990,
+    "synopsis": "A young man from a working-class neighborhood grows up idolizing the mob and rises through the ranks of the Lucchese crime family from errand boy to full partner. His lifestyle of power, money, and violence ultimately collapses under the weight of paranoia, betrayal, and law enforcement pressure. A kinetic, dazzling portrait of organized crime that captures both its seductive appeal and its brutal reality.",
+    "genres": ["Biography", "Crime", "Drama"],
+    "keywords": ["mob", "organized crime", "New York", "rise and fall", "loyalty", "betrayal", "drugs", "violence", "Italian-American", "mafia"],
+    "cast": ["Ray Liotta", "Robert De Niro", "Joe Pesci", "Lorraine Bracco", "Paul Sorvino"],
+    "director": "Martin Scorsese"
+  },
+  {
+    "id": 52,
+    "title": "The Wolf of Wall Street",
+    "year": 2013,
+    "synopsis": "A young stockbroker rises to spectacular wealth by running a massive securities fraud operation on Wall Street, fueled by greed, drugs, and an insatiable appetite for excess. His empire expands even as FBI investigators close in on him. An anarchic, blackly comic portrait of financial crime, masculinity, and the American appetite for wealth at any cost.",
+    "genres": ["Biography", "Comedy", "Crime", "Drama"],
+    "keywords": ["Wall Street", "greed", "fraud", "excess", "drugs", "FBI", "stockbroker", "wealth", "corruption", "financial crime"],
+    "cast": ["Leonardo DiCaprio", "Jonah Hill", "Margot Robbie", "Matthew McConaughey", "Kyle Chandler"],
+    "director": "Martin Scorsese"
+  },
+  {
+    "id": 53,
+    "title": "The Silence of the Lambs",
+    "year": 1991,
+    "synopsis": "A young FBI trainee seeks the help of imprisoned serial killer and psychiatrist Hannibal Lecter to help catch another active serial killer known as Buffalo Bill. Their strange, dangerous rapport becomes a psychological chess match as Lecter offers clues that twist and taunt her. A landmark thriller that redefined the serial killer genre through psychological tension rather than graphic horror.",
+    "genres": ["Crime", "Drama", "Horror", "Thriller"],
+    "keywords": ["serial killer", "FBI", "cannibalism", "psychological", "investigation", "profiling", "cat and mouse", "mentor", "horror"],
+    "cast": ["Jodie Foster", "Anthony Hopkins", "Scott Glenn", "Ted Levine"],
+    "director": "Jonathan Demme"
+  },
+  {
+    "id": 54,
+    "title": "Nightcrawler",
+    "year": 2014,
+    "synopsis": "A driven and morally vacant young man discovers freelance crime journalism — filming crime scenes and accidents to sell footage to local news — and relentlessly exploits it, blurring the line between journalist and criminal. His obsession escalates as he engineers situations rather than simply documents them. A chilling character study of sociopathy, exploitation, and the media's appetite for violence.",
+    "genres": ["Crime", "Drama", "Thriller"],
+    "keywords": ["media", "crime journalism", "sociopath", "ambition", "Los Angeles", "manipulation", "news", "exploitation", "surveillance"],
+    "cast": ["Jake Gyllenhaal", "Rene Russo", "Riz Ahmed", "Bill Paxton"],
+    "director": "Dan Gilroy"
+  },
+  {
+    "id": 55,
+    "title": "Die Hard",
+    "year": 1988,
+    "synopsis": "An off-duty New York police officer visiting his estranged wife in Los Angeles finds himself alone in a skyscraper taken hostage by a sophisticated group of European terrorists. Using his wits and tenacity, he systematically fights back while local and federal authorities fail to grasp the situation. The quintessential action thriller that defined the lone hero genre.",
+    "genres": ["Action", "Thriller"],
+    "keywords": ["hostage", "skyscraper", "one man army", "terrorists", "Christmas", "New York cop", "lone hero", "cat and mouse", "action"],
+    "cast": ["Bruce Willis", "Alan Rickman", "Bonnie Bedelia", "Reginald VelJohnson"],
+    "director": "John McTiernan"
+  },
+  {
+    "id": 56,
+    "title": "John Wick",
+    "year": 2014,
+    "synopsis": "A retired hitman's peaceful life is shattered when the son of a mob boss steals his car and kills his puppy — a final gift from his deceased wife. He re-emerges from retirement with terrifying efficiency to exact revenge, finding himself at war with the entire criminal underworld. A sleek, brutally stylized action film built around breathtaking choreographed combat sequences.",
+    "genres": ["Action", "Crime", "Thriller"],
+    "keywords": ["assassin", "revenge", "underworld", "gun-fu", "hitman", "action choreography", "grief", "criminal network", "combat"],
+    "cast": ["Keanu Reeves", "Michael Nyqvist", "Alfie Allen", "Willem Dafoe", "Ian McShane"],
+    "director": "Chad Stahelski"
+  },
+  {
+    "id": 57,
+    "title": "Mission: Impossible – Fallout",
+    "year": 2018,
+    "synopsis": "A special agent must prevent nuclear weapons from being detonated by an apocalyptic cult, racing against time while questioning the loyalty of an ally embedded in his team. The mission unfolds through a series of stunning practical action sequences across multiple countries. The gold standard of modern action filmmaking — technically audacious and relentlessly propulsive.",
+    "genres": ["Action", "Adventure", "Thriller"],
+    "keywords": ["espionage", "nuclear", "spy", "practical stunts", "chase", "IMF", "identity", "trust", "action thriller"],
+    "cast": ["Tom Cruise", "Henry Cavill", "Ving Rhames", "Simon Pegg", "Rebecca Ferguson", "Angela Bassett"],
+    "director": "Christopher McQuarrie"
+  },
+  {
+    "id": 58,
+    "title": "Mad Max: Fury Road",
+    "year": 2015,
+    "synopsis": "In a post-apocalyptic wasteland, a woman warrior leads a desperate escape across a vast desert with a group of enslaved women, pursued by a war-painted tyrant and his fanatical army. A lone drifter joins their flight and becomes an unlikely ally. A nonstop, operatic action film that redefined what the genre could look, feel, and say.",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "keywords": ["post-apocalyptic", "desert", "chase", "feminist", "survival", "cult", "wasteland", "vehicles", "rebellion", "practical effects"],
+    "cast": ["Tom Hardy", "Charlize Theron", "Nicholas Hoult", "Hugh Keays-Byrne"],
+    "director": "George Miller"
+  },
+  {
+    "id": 59,
+    "title": "Heat",
+    "year": 1995,
+    "synopsis": "A master thief and the obsessive detective hunting him develop a cautious mutual respect even as their climactic confrontation becomes inevitable. Between heists and investigations, both men struggle to maintain any personal relationships. A sprawling, meticulously crafted crime epic about professionalism, identity, and the loneliness of the dedicated man.",
+    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "keywords": ["heist", "detective", "cat and mouse", "Los Angeles", "professionalism", "crime", "robbery", "duality", "code of honor"],
+    "cast": ["Al Pacino", "Robert De Niro", "Val Kilmer", "Jon Voight", "Tom Sizemore", "Ashley Judd"],
+    "director": "Michael Mann"
+  },
+  {
+    "id": 60,
+    "title": "Collateral",
+    "year": 2004,
+    "synopsis": "A cab driver is taken hostage for a night by a contract killer who needs him to drive between five assassination targets before dawn. As the night progresses, the driver is forced to decide how far he will go and what he is willing to become to survive. A taut, nocturnal thriller set against the sleek anonymity of Los Angeles at night.",
+    "genres": ["Action", "Crime", "Thriller"],
+    "keywords": ["hitman", "taxi", "Los Angeles", "night", "hostage", "assassination", "moral choice", "one night", "cat and mouse"],
+    "cast": ["Tom Cruise", "Jamie Foxx", "Jada Pinkett Smith", "Mark Ruffalo"],
+    "director": "Michael Mann"
+  },
+  {
+    "id": 61,
+    "title": "Knives Out",
+    "year": 2019,
+    "synopsis": "When a wealthy mystery novelist is found dead the morning after his family's birthday celebration, a renowned detective is anonymously hired to investigate what everyone assumed was a suicide. The investigation reveals that nearly every family member had motive. A witty, intricately plotted mystery that subverts the whodunit genre by revealing the apparent answer early and then thoroughly complicating it.",
+    "genres": ["Comedy", "Crime", "Drama", "Mystery"],
+    "keywords": ["whodunit", "family", "inheritance", "detective", "murder mystery", "subversion", "wealthy", "ensemble", "comedy mystery"],
+    "cast": ["Daniel Craig", "Ana de Armas", "Chris Evans", "Jamie Lee Curtis", "Toni Collette", "Christopher Plummer"],
+    "director": "Rian Johnson"
+  },
+  {
+    "id": 62,
+    "title": "The Grand Budapest Hotel",
+    "year": 2014,
+    "synopsis": "A legendary hotel concierge and his devoted lobby boy become embroiled in a murder mystery and the theft of a priceless painting, setting off a madcap chase through an imaginary European country between the wars. Their adventure is narrated through an elaborate nested structure of storytellers spanning decades. A precisely crafted, visually exquisite comedy about elegance, loyalty, and the death of a civilization.",
+    "genres": ["Adventure", "Comedy", "Crime", "Drama"],
+    "keywords": ["hotel", "1930s Europe", "murder mystery", "heist", "loyalty", "stylized", "nostalgic", "friendship", "ensemble"],
+    "cast": ["Ralph Fiennes", "Tony Revolori", "Saoirse Ronan", "Tilda Swinton", "Bill Murray", "Jeff Goldblum"],
+    "director": "Wes Anderson"
+  },
+  {
+    "id": 63,
+    "title": "Moonrise Kingdom",
+    "year": 2012,
+    "synopsis": "Two twelve-year-olds fall in love on a small New England island in 1965 and run away together, sending the island's adults into a panicked search. Their escape is tender and purposeful compared to the chaos and dysfunction of the adult world surrounding them. A delicately whimsical love story about the seriousness of childhood feeling and the absurdity of adult authority.",
+    "genres": ["Adventure", "Comedy", "Drama", "Romance"],
+    "keywords": ["childhood", "first love", "coming of age", "runaway", "New England", "1960s", "quirky", "summer", "innocence"],
+    "cast": ["Jared Gilman", "Kara Hayward", "Bruce Willis", "Bill Murray", "Edward Norton", "Frances McDormand"],
+    "director": "Wes Anderson"
+  },
+  {
+    "id": 64,
+    "title": "Before Sunrise",
+    "year": 1995,
+    "synopsis": "A young American man and a French woman meet on a train and decide to spend one spontaneous night walking and talking through Vienna before he must board his morning flight. Their conversation ranges across love, philosophy, and the impossibility of truly knowing another person. A deeply romantic film built entirely out of dialogue and the electricity of a chance encounter.",
+    "genres": ["Drama", "Romance"],
+    "keywords": ["romance", "Vienna", "conversation", "strangers", "one night", "philosophy", "connection", "Europe", "travel", "spontaneous"],
+    "cast": ["Ethan Hawke", "Julie Delpy"],
+    "director": "Richard Linklater"
+  },
+  {
+    "id": 65,
+    "title": "Before Sunset",
+    "year": 2004,
+    "synopsis": "Nine years after their night in Vienna, the same two people meet again in Paris, where he is on a book tour for a novel born from their encounter. They walk and talk through the city with only hours before his return flight, and what remains unfinished between them becomes undeniable. A beautifully naturalistic sequel about time, regret, and the choices that define a life.",
+    "genres": ["Drama", "Romance"],
+    "keywords": ["romance", "Paris", "reunion", "conversation", "nostalgia", "regret", "second chance", "real time", "connection"],
+    "cast": ["Ethan Hawke", "Julie Delpy"],
+    "director": "Richard Linklater"
+  },
+  {
+    "id": 66,
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "year": 2004,
+    "synopsis": "After a painful breakup, a woman undergoes a medical procedure to erase all memories of her ex-boyfriend. Discovering this, he undergoes the same procedure, but during the erasure he fights to preserve what they had. A fractured, heartbreaking meditation on love, memory, and the impossibility of escaping your own feelings.",
+    "genres": ["Drama", "Romance", "Sci-Fi"],
+    "keywords": ["memory", "love", "breakup", "erasing memories", "relationship", "mind", "loss", "science fiction", "non-linear"],
+    "cast": ["Jim Carrey", "Kate Winslet", "Kirsten Dunst", "Mark Ruffalo", "Elijah Wood"],
+    "director": "Michel Gondry"
+  },
+  {
+    "id": 67,
+    "title": "Lost in Translation",
+    "year": 2003,
+    "synopsis": "An aging movie star filming a whiskey commercial in Tokyo and a young woman who is also adrift in the city's disorienting solitude form an unlikely friendship during their overlapping hotel stays. Their connection exists outside ordinary life, defined by what goes unspoken between them. A quiet, melancholy film about loneliness, connection, and the things we cannot say.",
+    "genres": ["Drama", "Romance"],
+    "keywords": ["loneliness", "Tokyo", "Japan", "midlife", "friendship", "alienation", "hotel", "connection", "marriage", "wandering"],
+    "cast": ["Bill Murray", "Scarlett Johansson", "Giovanni Ribisi"],
+    "director": "Sofia Coppola"
+  },
+  {
+    "id": 68,
+    "title": "Little Miss Sunshine",
+    "year": 2006,
+    "synopsis": "A deeply dysfunctional family piles into a beat-up VW bus to drive their young daughter to a children's beauty pageant in California, each member carrying their own burden of failure and self-delusion. The road trip forces them to confront their failures and rediscover their love for one another. A warm, bittersweet comedy about failure, family, and refusing to accept the world's standards of success.",
+    "genres": ["Adventure", "Comedy", "Drama"],
+    "keywords": ["road trip", "family", "pageant", "failure", "dysfunction", "comedy drama", "identity", "acceptance", "quirky"],
+    "cast": ["Abigail Breslin", "Greg Kinnear", "Toni Collette", "Steve Carell", "Alan Arkin", "Paul Dano"],
+    "director": "Jonathan Dayton, Valerie Faris"
+  },
+  {
+    "id": 69,
+    "title": "Juno",
+    "year": 2007,
+    "synopsis": "A sharp-tongued teenager becomes unexpectedly pregnant after a single encounter with her best friend and decides to carry the baby to term, handing it over to an eager suburban couple. Her journey forces both couples to examine what they truly want from life. A wryly funny and tender coming-of-age film about choice, maturity, and unexpected connection.",
+    "genres": ["Comedy", "Drama"],
+    "keywords": ["teen pregnancy", "adoption", "coming of age", "family", "indie", "quirky", "maturity", "friendship", "suburban"],
+    "cast": ["Ellen Page", "Michael Cera", "Jennifer Garner", "Jason Bateman", "Allison Janney"],
+    "director": "Jason Reitman"
+  },
+  {
+    "id": 70,
+    "title": "The Big Short",
+    "year": 2015,
+    "synopsis": "Three separate groups of investors discover the housing bubble that would trigger the 2008 financial crisis and bet against it, growing rich while watching the economy collapse around them. The film explains complicated financial instruments through irreverent direct addresses to the audience. An enraging, darkly comic autopsy of greed, stupidity, and systemic failure on Wall Street.",
+    "genres": ["Biography", "Comedy", "Drama"],
+    "keywords": ["financial crisis", "Wall Street", "housing bubble", "greed", "fraud", "banking", "2008", "real events", "economic collapse"],
+    "cast": ["Christian Bale", "Steve Carell", "Ryan Gosling", "Brad Pitt"],
+    "director": "Adam McKay"
+  },
+  {
+    "id": 71,
+    "title": "Saving Private Ryan",
+    "year": 1998,
+    "synopsis": "Following the harrowing D-Day landing at Omaha Beach, an Army captain leads a small squad deep into enemy-held France to find and bring home a paratrooper whose three brothers have all been killed in action. The mission tests the squad's sense of duty and survival instinct in brutal, unrelenting detail. A viscerally realistic war film that changed how combat is depicted on screen.",
+    "genres": ["Drama", "War"],
+    "keywords": ["World War II", "D-Day", "soldiers", "duty", "sacrifice", "combat", "rescue mission", "brotherhood", "heroism"],
+    "cast": ["Tom Hanks", "Tom Sizemore", "Edward Burns", "Barry Pepper", "Matt Damon"],
+    "director": "Steven Spielberg"
+  },
+  {
+    "id": 72,
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "synopsis": "A group of Marine recruits endures brutal training under a sadistic drill sergeant before being deployed to the chaos of the Vietnam War. Two distinct halves — boot camp and combat — offer contrasting portraits of how war manufactures and then destroys men. A cold, precise examination of dehumanization and the paradox of institutional violence.",
+    "genres": ["Drama", "War"],
+    "keywords": ["Vietnam", "military training", "dehumanization", "combat", "Marines", "war trauma", "duality", "masculinity", "institution"],
+    "cast": ["Matthew Modine", "R. Lee Ermey", "Vincent D'Onofrio", "Adam Baldwin"],
+    "director": "Stanley Kubrick"
+  },
+  {
+    "id": 73,
+    "title": "Apocalypse Now",
+    "year": 1979,
+    "synopsis": "An Army captain during the Vietnam War is ordered to travel up a river into Cambodia and assassinate a rogue Special Forces colonel who has set himself up as a god among the indigenous people. The journey becomes increasingly surreal and hallucinatory. A fever dream adaptation of Conrad's Heart of Darkness that captures war as a descent into the irrational.",
+    "genres": ["Drama", "Mystery", "War"],
+    "keywords": ["Vietnam", "river journey", "madness", "colonialism", "war", "Conrad", "surreal", "power", "corruption", "jungle"],
+    "cast": ["Martin Sheen", "Marlon Brando", "Robert Duvall", "Dennis Hopper"],
+    "director": "Francis Ford Coppola"
+  },
+  {
+    "id": 74,
+    "title": "The Hurt Locker",
+    "year": 2008,
+    "synopsis": "An adrenaline-addicted bomb disposal specialist leads his team through a tour of duty in Iraq, taking increasingly reckless risks that endanger his colleagues. When his rotation ends, he struggles to readjust to ordinary life. An intense, close-quarters war film about addiction to danger and the way combat hollows out a man's capacity for peace.",
+    "genres": ["Drama", "Thriller", "War"],
+    "keywords": ["Iraq", "bomb disposal", "adrenaline", "PTSD", "soldiers", "addiction", "combat", "reintegration", "war trauma"],
+    "cast": ["Jeremy Renner", "Anthony Mackie", "Brian Geraghty", "Guy Pearce"],
+    "director": "Kathryn Bigelow"
+  },
+  {
+    "id": 75,
+    "title": "Zero Dark Thirty",
+    "year": 2012,
+    "synopsis": "The decade-long CIA manhunt for Osama bin Laden is chronicled through the eyes of a tenacious female analyst who becomes obsessed with finding him. The film depicts the controversial methods used and the bureaucratic resistance she fights at every turn. A procedural, deliberately neutral examination of intelligence gathering, moral compromise, and the costs of persistence.",
+    "genres": ["Drama", "History", "Thriller"],
+    "keywords": ["CIA", "bin Laden", "terrorism", "intelligence", "9/11", "manhunt", "torture", "real events", "obsession", "military"],
+    "cast": ["Jessica Chastain", "Jason Clarke", "Joel Edgerton", "Mark Strong"],
+    "director": "Kathryn Bigelow"
+  },
+  {
+    "id": 76,
+    "title": "Hacksaw Ridge",
+    "year": 2016,
+    "synopsis": "A deeply religious pacifist enlists in the U.S. Army during World War II but refuses to carry a weapon on grounds of conscience, facing ridicule from fellow soldiers. At the Battle of Okinawa he stays on the battlefield alone after his unit retreats and carries dozens of wounded men to safety. An extraordinary true story of moral courage and battlefield valor under impossible circumstances.",
+    "genres": ["Biography", "Drama", "History", "War"],
+    "keywords": ["pacifism", "World War II", "faith", "heroism", "conscientious objector", "Okinawa", "medic", "real events", "courage"],
+    "cast": ["Andrew Garfield", "Sam Worthington", "Luke Bracey", "Teresa Palmer", "Hugo Weaving", "Vince Vaughn"],
+    "director": "Mel Gibson"
+  },
+  {
+    "id": 77,
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "synopsis": "Five years after a catastrophic snap wiped out half of all life in the universe, the surviving Avengers mount a desperate time-travel mission to undo Thanos's genocide. The final confrontation brings together every hero for a monumental battle that closes a decade-long saga. An unprecedented piece of franchise storytelling that delivers both emotional catharsis and spectacular action.",
+    "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+    "keywords": ["Marvel", "superhero", "time travel", "ensemble", "Thanos", "sacrifice", "franchise", "epic", "battle", "redemption"],
+    "cast": ["Robert Downey Jr.", "Chris Evans", "Mark Ruffalo", "Chris Hemsworth", "Scarlett Johansson", "Jeremy Renner"],
+    "director": "Anthony and Joe Russo"
+  },
+  {
+    "id": 78,
+    "title": "Black Panther",
+    "year": 2018,
+    "synopsis": "Newly crowned king of the technologically advanced African nation of Wakanda, T'Challa faces a powerful challenger who seeks to use Wakanda's resources to wage global war against the world's oppressors. The conflict forces T'Challa to reckon with his nation's isolationism and his own sense of duty. A culturally resonant superhero film grounded in genuine political and emotional stakes.",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "keywords": ["Marvel", "superhero", "Africa", "royalty", "technology", "isolationism", "identity", "colonialism", "political"],
+    "cast": ["Chadwick Boseman", "Michael B. Jordan", "Lupita Nyong'o", "Danai Gurira", "Martin Freeman", "Angela Bassett"],
+    "director": "Ryan Coogler"
+  },
+  {
+    "id": 79,
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "synopsis": "A ragtag group of space criminals — a human thief, a genetically engineered raccoon, a tree creature, a fierce warrior, and an alien seeking revenge — are thrown together and must become heroes to prevent a stolen orb from destroying an entire planet. A rollicking cosmic adventure that blends irreverent humor with genuine heart. Marvel's most unexpected and delightful ensemble.",
+    "genres": ["Action", "Adventure", "Comedy", "Sci-Fi"],
+    "keywords": ["Marvel", "space", "ensemble", "comedy", "unlikely heroes", "found family", "cosmic", "mixtape", "adventure"],
+    "cast": ["Chris Pratt", "Zoe Saldana", "Dave Bautista", "Vin Diesel", "Bradley Cooper"],
+    "director": "James Gunn"
+  },
+  {
+    "id": 80,
+    "title": "Iron Man",
+    "year": 2008,
+    "synopsis": "A brilliant but arrogant weapons manufacturer is captured by terrorists and forced to build a weapon for them. Instead he builds an armored suit and escapes, then refines the technology to become a global defender. The film that launched the Marvel Cinematic Universe, powered by a charismatic lead performance and a grounded approach to superhero origins.",
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "keywords": ["Marvel", "superhero", "armor", "technology", "origin story", "weapons", "redemption", "genius", "Afghanistan"],
+    "cast": ["Robert Downey Jr.", "Gwyneth Paltrow", "Jeff Bridges", "Terrence Howard"],
+    "director": "Jon Favreau"
+  },
+  {
+    "id": 81,
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "synopsis": "A super soldier navigating life in modern Washington D.C. discovers that the intelligence agency he works for has been infiltrated by a shadowy enemy organization, and that his long-lost best friend may be the lethal assassin sent to kill him. A Marvel film that functions as a genuinely tense political thriller about surveillance, institutional trust, and loyalty.",
+    "genres": ["Action", "Adventure", "Sci-Fi", "Thriller"],
+    "keywords": ["Marvel", "spy thriller", "conspiracy", "government", "surveillance", "brainwashing", "loyalty", "HYDRA", "friendship"],
+    "cast": ["Chris Evans", "Scarlett Johansson", "Sebastian Stan", "Anthony Mackie", "Robert Redford"],
+    "director": "Anthony and Joe Russo"
+  },
+  {
+    "id": 82,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "synopsis": "A teenager from Brooklyn discovers he has been bitten by a radioactive spider just as multiple alternate-universe Spider-People appear in his world. Together they must stop a supervillain from tearing apart the dimensional fabric. A visually revolutionary animated film that honors the Spider-Man legacy while crafting something entirely new and exhilarating.",
+    "genres": ["Action", "Adventure", "Animation", "Comedy"],
+    "keywords": ["Spider-Man", "multiverse", "animation", "superhero", "coming of age", "identity", "diverse", "Brooklyn", "comic book"],
+    "cast": ["Shameik Moore", "Jake Johnson", "Hailee Steinfeld", "Mahershala Ali", "Nicolas Cage", "John Mulaney"],
+    "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman"
+  },
+  {
+    "id": 83,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "synopsis": "A young hobbit inherits a ring of immense and dangerous power and must carry it across a perilous world to be destroyed, accompanied by a fellowship of humans, elves, dwarves, and a wizard. The journey introduces a fully realized fantasy world of extraordinary depth and beauty. Peter Jackson's landmark adaptation set the standard for modern fantasy filmmaking.",
+    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "keywords": ["fantasy", "quest", "fellowship", "ring", "Middle-earth", "Tolkien", "epic", "good vs evil", "magic", "friendship"],
+    "cast": ["Elijah Wood", "Ian McKellen", "Viggo Mortensen", "Sean Astin", "Cate Blanchett", "Orlando Bloom"],
+    "director": "Peter Jackson"
+  },
+  {
+    "id": 84,
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "synopsis": "The War of the Ring reaches its climax as armies clash at the gates of Mordor while the fate of Middle-earth rests on two small hobbits making a desperate final push to the volcanic fires of Mount Doom. Love, courage, and friendship are tested to absolute limits. A triumphant conclusion to one of cinema's greatest achievements.",
+    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "keywords": ["fantasy", "war", "epic", "sacrifice", "Middle-earth", "Tolkien", "battle", "friendship", "quest ending", "courage"],
+    "cast": ["Elijah Wood", "Ian McKellen", "Viggo Mortensen", "Andy Serkis", "Sean Astin", "Cate Blanchett"],
+    "director": "Peter Jackson"
+  },
+  {
+    "id": 85,
+    "title": "Indiana Jones and the Raiders of the Lost Ark",
+    "year": 1981,
+    "synopsis": "An adventure-seeking archaeologist races across the globe against the Nazis to find the Ark of the Covenant, a biblical artifact of catastrophic power. His journey involves elaborate booby traps, a ruthless foe, and a complicated reunion with a former flame. The template for the modern adventure film — perfectly constructed, endlessly thrilling.",
+    "genres": ["Action", "Adventure"],
+    "keywords": ["archaeology", "Nazis", "adventure", "treasure", "action hero", "1930s", "biblical", "globe-trotting", "chase"],
+    "cast": ["Harrison Ford", "Karen Allen", "Paul Freeman", "John Rhys-Davies", "Denholm Elliott"],
+    "director": "Steven Spielberg"
+  },
+  {
+    "id": 86,
+    "title": "Jurassic Park",
+    "year": 1993,
+    "synopsis": "A billionaire entrepreneur creates a theme park populated with genetically cloned dinosaurs and invites scientists to certify it as safe. When the park's systems fail during a preview visit, survivors must escape through a jungle filled with predators that have not walked the earth in sixty-five million years. A landmark blockbuster that remains a masterclass in suspense and spectacle.",
+    "genres": ["Action", "Adventure", "Sci-Fi", "Thriller"],
+    "keywords": ["dinosaurs", "theme park", "genetic engineering", "survival", "science gone wrong", "island", "chaos theory", "creature feature"],
+    "cast": ["Sam Neill", "Laura Dern", "Jeff Goldblum", "Richard Attenborough", "Samuel L. Jackson"],
+    "director": "Steven Spielberg"
+  },
+  {
+    "id": 87,
+    "title": "Star Wars: A New Hope",
+    "year": 1977,
+    "synopsis": "A farm boy from a desert planet discovers he is the key to a rebellion against a totalitarian galactic empire. Aided by a princess, a cynical smuggler, a wise old mystic, and two robots, he joins the fight that will define his destiny. The film that invented modern blockbuster cinema and created one of the great mythologies of the twentieth century.",
+    "genres": ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+    "keywords": ["space opera", "rebellion", "empire", "chosen one", "Force", "robots", "galaxy", "hero's journey", "mythology", "space"],
+    "cast": ["Mark Hamill", "Harrison Ford", "Carrie Fisher", "Alec Guinness", "Peter Cushing"],
+    "director": "George Lucas"
+  },
+  {
+    "id": 88,
+    "title": "The Empire Strikes Back",
+    "year": 1980,
+    "synopsis": "The Rebel Alliance is scattered and pursued as the young hero travels to a remote swamp planet to be trained in the ways of the Force by a diminutive ancient master. A shocking revelation about his father's identity changes everything he thought he knew. The definitive sequel — darker, richer, and more emotionally devastating than its predecessor.",
+    "genres": ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+    "keywords": ["space opera", "Jedi training", "father reveal", "rebellion", "Force", "dark side", "twist", "galaxy", "mentor"],
+    "cast": ["Mark Hamill", "Harrison Ford", "Carrie Fisher", "Billy Dee Williams", "Frank Oz"],
+    "director": "Irvin Kershner"
+  },
+  {
+    "id": 89,
+    "title": "Spirited Away",
+    "year": 2001,
+    "synopsis": "A young girl stumbles into a spirit world while her parents are transformed into pigs, and must work in a magical bathhouse to find a way to rescue them and return home. Along the way she encounters a vast cast of strange spirits and rediscovers her own identity and courage. An astonishing animated film of boundless visual invention and genuine emotional depth.",
+    "genres": ["Animation", "Adventure", "Family", "Fantasy"],
+    "keywords": ["spirit world", "coming of age", "Japanese mythology", "magic", "courage", "identity", "family", "fantasy", "Miyazaki"],
+    "cast": ["Daveigh Chase", "Suzanne Pleshette", "Miyu Irino"],
+    "director": "Hayao Miyazaki"
+  },
+  {
+    "id": 90,
+    "title": "Princess Mononoke",
+    "year": 1997,
+    "synopsis": "An ancient curse drives a young warrior from his village and leads him into a conflict between industrializing humans and the forest gods they are destroying. He falls between the two sides, trying to find peace in a war where there is no clear villain. A majestic animated epic about environmentalism, industrialization, and the cost of human progress.",
+    "genres": ["Animation", "Action", "Adventure", "Fantasy"],
+    "keywords": ["environment", "war", "spirits", "Japanese mythology", "industrialization", "nature", "moral ambiguity", "forest", "Miyazaki"],
+    "cast": ["Billy Crudup", "Claire Danes", "Minnie Driver", "Billy Bob Thornton"],
+    "director": "Hayao Miyazaki"
+  },
+  {
+    "id": 91,
+    "title": "Coco",
+    "year": 2017,
+    "synopsis": "A young aspiring musician from a family that has banned music discovers a passage to the Land of the Dead on the Day of the Dead. He searches for his musical idol and uncovers long-buried family secrets that reframe everything he thought he knew about his heritage. A dazzling celebration of Mexican culture and an emotionally overwhelming meditation on memory, family, and legacy.",
+    "genres": ["Animation", "Adventure", "Comedy", "Family", "Music"],
+    "keywords": ["Day of the Dead", "family", "music", "Mexico", "heritage", "memory", "afterlife", "identity", "legacy", "ancestry"],
+    "cast": ["Anthony Gonzalez", "Gael García Bernal", "Benjamin Bratt", "Alanna Ubach"],
+    "director": "Lee Unkrich"
+  },
+  {
+    "id": 92,
+    "title": "Inside Out",
+    "year": 2015,
+    "synopsis": "The emotional control room inside an eleven-year-old girl's mind is thrown into chaos when Joy and Sadness are swept away from headquarters during a critical period of upheaval in the girl's life. Their journey through the landscape of memory and imagination reveals the necessity of difficult emotions. Pixar's most formally inventive film — emotionally intelligent and visually extraordinary.",
+    "genres": ["Animation", "Adventure", "Comedy", "Drama", "Family"],
+    "keywords": ["emotions", "childhood", "memory", "psychology", "moving", "growing up", "family", "imagination", "sadness", "joy"],
+    "cast": ["Amy Poehler", "Phyllis Smith", "Richard Kind", "Bill Hader", "Mindy Kaling"],
+    "director": "Pete Docter"
+  },
+  {
+    "id": 93,
+    "title": "Up",
+    "year": 2009,
+    "synopsis": "A curmudgeonly old widower ties thousands of balloons to his house and floats off toward South America to fulfill a lifelong promise he made with his late wife. An enthusiastic young scout accidentally comes along for the adventure. What begins as a whimsical premise becomes one of cinema's most moving meditations on grief, friendship, and the adventure of living.",
+    "genres": ["Animation", "Adventure", "Comedy", "Drama", "Family"],
+    "keywords": ["grief", "friendship", "adventure", "elderly", "widower", "South America", "balloons", "acceptance", "purpose", "scout"],
+    "cast": ["Edward Asner", "Jordan Nagai", "John Ratzenberger", "Christopher Plummer"],
+    "director": "Pete Docter"
+  },
+  {
+    "id": 94,
+    "title": "Toy Story",
+    "year": 1995,
+    "synopsis": "A cowboy doll is displaced as his owner's favorite when a new space ranger action figure arrives, and their rivalry becomes an unlikely partnership when both toys must escape and return home before the family moves away. The first fully computer-animated feature film — a technical breakthrough that also happened to be genuinely funny and emotionally resonant.",
+    "genres": ["Animation", "Adventure", "Comedy", "Family"],
+    "keywords": ["toys", "friendship", "rivalry", "childhood", "adventure", "jealousy", "loyalty", "animated", "identity", "home"],
+    "cast": ["Tom Hanks", "Tim Allen", "Don Rickles", "Jim Varney", "Wallace Shawn"],
+    "director": "John Lasseter"
+  },
+  {
+    "id": 95,
+    "title": "WALL-E",
+    "year": 2008,
+    "synopsis": "The last operational robot on an abandoned, garbage-covered Earth spends his days compacting trash and collecting trinkets until a sleek probe robot arrives and changes everything. Their wordless love story becomes the catalyst for humanity's return to the planet it destroyed. A nearly silent science fiction masterpiece that wraps an environmental warning inside a tender love story.",
+    "genres": ["Animation", "Adventure", "Family", "Romance", "Sci-Fi"],
+    "keywords": ["robot", "love", "Earth", "environment", "garbage", "dystopia", "space", "silent film", "future", "humanity"],
+    "cast": ["Ben Burtt", "Elissa Knight", "Jeff Garlin", "Sigourney Weaver"],
+    "director": "Andrew Stanton"
+  },
+  {
+    "id": 96,
+    "title": "The Lion King",
+    "year": 1994,
+    "synopsis": "A young lion prince flees his kingdom after being tricked into believing he caused his father's death, and grows up in exile before a vision of his father compels him to return and reclaim his throne from his treacherous uncle. A grand, mythological story about guilt, identity, and the call of destiny. Disney's defining achievement of the 1990s animation renaissance.",
+    "genres": ["Animation", "Adventure", "Drama", "Family"],
+    "keywords": ["royalty", "exile", "destiny", "father-son", "betrayal", "Africa", "guilt", "identity", "Shakespeare", "pride"],
+    "cast": ["Matthew Broderick", "Jeremy Irons", "James Earl Jones", "Jonathan Taylor Thomas", "Whoopi Goldberg"],
+    "director": "Roger Allers, Rob Minkoff"
+  },
+  {
+    "id": 97,
+    "title": "Forrest Gump",
+    "year": 1994,
+    "synopsis": "A man with a low IQ but an enormous heart stumbles through decades of American history — from the civil rights movement to Vietnam to the AIDS crisis — becoming an accidental witness and participant in pivotal moments. His simple devotion to those he loves anchors a story told as a letter read to a stranger at a bus stop. A crowd-pleasing epic about fate, innocence, and the strange paths a life can take.",
+    "genres": ["Drama", "Romance"],
+    "keywords": ["American history", "innocence", "Vietnam", "destiny", "love", "disability", "nostalgia", "1960s", "1970s", "1980s"],
+    "cast": ["Tom Hanks", "Robin Wright", "Gary Sinise", "Sally Field"],
+    "director": "Robert Zemeckis"
+  },
+  {
+    "id": 98,
+    "title": "The Truman Show",
+    "year": 1998,
+    "synopsis": "A man has lived his entire life as the unwitting star of the world's most popular television program, his every moment broadcast from within a vast constructed set that he believes is the real world. As tiny cracks appear in his reality, he begins to question everything he knows. A prescient satire about surveillance, manufactured reality, and the courage it takes to seek the truth.",
+    "genres": ["Comedy", "Drama", "Sci-Fi"],
+    "keywords": ["surveillance", "reality TV", "media", "control", "identity", "truth", "artificiality", "freedom", "manipulation"],
+    "cast": ["Jim Carrey", "Ed Harris", "Laura Linney", "Noah Emmerich"],
+    "director": "Peter Weir"
+  },
+  {
+    "id": 99,
+    "title": "Back to the Future",
+    "year": 1985,
+    "synopsis": "A teenager is accidentally transported back to 1955 in a time machine built by his eccentric scientist friend, and must find a way to return to 1985 without disrupting his parents' first meeting — which he has accidentally sabotaged. A perfectly engineered adventure comedy that combines airtight time travel logic with genuine warmth. One of the most purely enjoyable films ever made.",
+    "genres": ["Adventure", "Comedy", "Sci-Fi"],
+    "keywords": ["time travel", "1950s", "parents", "friendship", "DeLorean", "adventure", "paradox", "inventor", "family", "humor"],
+    "cast": ["Michael J. Fox", "Christopher Lloyd", "Lea Thompson", "Crispin Glover", "Thomas F. Wilson"],
+    "director": "Robert Zemeckis"
+  },
+  {
+    "id": 100,
+    "title": "Pulp Fiction",
+    "year": 1994,
+    "synopsis": "Multiple interconnected stories of Los Angeles criminals unfold across a fractured timeline, weaving together two hitmen, a mob boss and his wife, a boxer who refuses to take a fall, and a pair of diner robbers. A playful yet violent remix of crime fiction tropes that announced a new kind of American cinema. Referential, profane, and deeply cinematic.",
+    "genres": ["Crime", "Drama"],
+    "keywords": ["crime", "non-linear", "Los Angeles", "hitmen", "mob", "violence", "dialogue", "dark humor", "redemption", "indie"],
+    "cast": ["John Travolta", "Samuel L. Jackson", "Uma Thurman", "Bruce Willis", "Harvey Keitel", "Tim Roth"],
+    "director": "Quentin Tarantino"
+  }
+]
